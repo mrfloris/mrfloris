@@ -1,18 +1,51 @@
 # Hi there! 👋
-I'm involved in various endeavors, and it's a pleasure to make your acquaintance. Please bear with me as I continue to learn and grow.
 
-## Some info
-- 🔭 Currently, I'm engrossed in several projects, where I share my thoughts on my personal website [MRF](https://github.com/mrfdev/MRF), manage Minecraft servers like [1MB](https://github.com/mrfdev/1MB), provide support for [CMI](https://github.com/mrfdev/CMI), and administer online forums like [OMG](https://github.com/mrfdev/OMG).
-- 🌱 My present focus is on getting through each day, taking one step at a time.
-- 👯 I'm eager to collaborate with others to enhance every aspect of my life. If you have any suggestions related to my GitHub projects, I'll be sure to address them when I can find the time.
-- 🤔 I could use some help with the CMI project, specifically in figuring out the best approach to incorporate a wide variety of emotes into the game.
-- 💬 Feel free to ask me why I only trust four people in my life, while fully trusting your insights and contributions to what I do daily.
-- 📫 You can reach me on Twitter as [@floris](https://twitter.com/floris) or on Discord as [@mrfloris](https://discord.gg/floris).
-- 😄 Pronouns: Most people refer to me as floris or mrfloris, and I don't particularly fancy nicknames beyond those.
-- ⚡ Fun fact: The rabbit hole goes deeper than you might ever realize. Please remember to be kind to others. [.](https://creations.nl)
+Welcome to my corner of GitHub!  
+I'm Floris (sometimes called mrfloris) and I'm glad you stopped by. Here, you'll find a mix of technical projects, creative experiments, and a few rabbit holes. I'm always learning, growing, and (hopefully) helping others along the way.
 
-## Stats
+## 🚀 About Me
+
+- 🔭 **Current Projects:**  
+  - Personal website: [MRF](https://github.com/mrfdev/MRF)  
+  - Minecraft servers: [1MB](https://github.com/mrfdev/1MB)  
+  - Minecraft plugins & support: [CMI](https://github.com/mrfdev/CMI)  
+  - Community forums: [OMG](https://github.com/mrfdev/OMG)  
+  - **New:**  
+    - [MCLP](https://github.com/mrfloris/MCLP) – Minecraft launch profiles and tools  
+    - [3DPrinting](https://github.com/mrfloris/3DPrinting) – My 3D print logs, designs, and setups  
+    - [mac](https://github.com/mrfloris/mac) – Mac scripts, tips, and utilities  
+    - [guitars](https://github.com/mrfloris/guitars) – My guitar hobby
+- 🌱 **Focus:** Taking each day as it comes, step by step.
+- 👯 **Collaboration:** I'm always open to ideas and pull requests—especially for the CMI project (still trying to crack the emote code!).
+- 🤔 **Suggestions:** Have feedback? Please share—it helps me improve my projects and maybe even myself.
+- 💬 **Ask me anything:** From server config tips to why I trust so few people, I'm happy to chat.
+- 📫 **Reach me:**  
+  - [Twitter](https://twitter.com/floris)  
+  - [Discord](https://discord.gg/floris) (@mrfloris)  
+- 😄 **Pronouns:** Just floris or mrfloris is perfect.
+- ⚡ **Fun fact:** The rabbit hole goes way deeper than you think. Be kind—you never know what others are facing. [More about me](https://creations.nl)
+
+## 📊 GitHub Stats
+
 ![mrfloris](https://github-readme-stats.vercel.app/api?username=mrfloris&show_icons=true&locale=en&theme=vue-dark)
 
-## Version
-Version 1.1.1, build 007, last updated on February 29th, 2024
+## 📁 Featured Repositories
+
+| Project                     | Description                                 |
+|-----------------------------|---------------------------------------------|
+| [MRF](https://github.com/mrfdev/MRF)           | Personal site, notes, & code archive        |
+| [1MB](https://github.com/mrfdev/1MB)           | Minecraft server resources                  |
+| [CMI](https://github.com/mrfdev/CMI)           | Plugin configs & support                    |
+| [OMG](https://github.com/mrfdev/OMG)           | Community forums platform                   |
+| [MCLP](https://github.com/mrfloris/MCLP)         | Minecraft launch profiles & tools           |
+| [3DPrinting](https://github.com/mrfloris/3DPrinting) | 3D printing logs & projects                 |
+| [mac](https://github.com/mrfloris/mac)           | macOS scripts & utilities                   |
+| [guitars](https://github.com/mrfloris/guitars)   | *(coming soon!)* Guitar projects & info     |
+
+## 📅 Version
+
+Version 1.2.0, build 008 — last updated on June 19th, 2025
+
+---
+
+_Thanks for visiting! If you found something useful, let me know. If you want to collaborate, just say hi!_
